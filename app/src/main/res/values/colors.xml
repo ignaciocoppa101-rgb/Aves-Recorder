@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="record_red">#C62828</color>
+    <color name="surface_bg">#F5F7F5</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1C241E</color>
+    <color name="text_secondary">#5A685D</color>
+    <color name="badge_bg">#E8F5E9</color>
+    <color name="badge_text">#2E7D32</color>
+    <color name="divider">#DCE3DD</color>
+</resources>
